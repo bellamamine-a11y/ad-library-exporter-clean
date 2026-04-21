@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ad Library Research Exporter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Ad Library Research Exporter</h1>
+    <p class="build">Build: clean-v1</p>
+
+    <div id="status" class="status">Ready.</div>
+
+    <div class="summary">
+      <p><strong>Current run:</strong> <span id="capturedCount">0</span></p>
+      <p><strong>Saved rows:</strong> <span id="savedCount">0</span></p>
+    </div>
+
+    <div class="buttons">
+      <button id="captureBtn">Capture Visible Ads</button>
+      <button id="exportBtn">Export CSV</button>
+      <button id="clearBtn" class="danger">Clear Data</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f7f9;
+  color: #111;
+}
+
+.wrap {
+  width: 360px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 4px;
+}
+
+.build {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: #666;
+}
+
+.status,
+.summary {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.status {
+  min-height: 36px;
+  font-size: 13px;
+}
+
+.summary p {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.buttons {
+  display: grid;
+  gap: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#captureBtn,
+#exportBtn {
+  background: #111;
+  color: #fff;
+}
+
+#clearBtn {
+  background: #d32f2f;
+  color: #fff;
+}

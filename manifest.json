@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Ad Library Research Exporter",
+  "version": "0.1.0",
+  "description": "Capture visible ads from Meta Ad Library and export to CSV.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://facebook.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
